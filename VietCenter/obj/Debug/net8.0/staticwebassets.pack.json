@@ -1,0 +1,349 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\VietCenter.bundle.scp.css",
+      "PackagePath": "staticwebassets\\VietCenter.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\2-5599.webp",
+      "PackagePath": "staticwebassets\\images\\2-5599.webp"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\Tour-Ha-Giang-6N5D-1.jpg",
+      "PackagePath": "staticwebassets\\images\\Tour-Ha-Giang-6N5D-1.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\amthuchanoi.webp",
+      "PackagePath": "staticwebassets\\images\\amthuchanoi.webp"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\amthuchoian.webp",
+      "PackagePath": "staticwebassets\\images\\amthuchoian.webp"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\amthuchue.jpg",
+      "PackagePath": "staticwebassets\\images\\amthuchue.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\amthucsg.jpg",
+      "PackagePath": "staticwebassets\\images\\amthucsg.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\anhbanner.webp",
+      "PackagePath": "staticwebassets\\images\\anhbanner.webp"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\ba-na-hills-1.jpg",
+      "PackagePath": "staticwebassets\\images\\ba-na-hills-1.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\chua100t.webp",
+      "PackagePath": "staticwebassets\\images\\chua100t.webp"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\du-lich-hoi-an-800px.jpg",
+      "PackagePath": "staticwebassets\\images\\du-lich-hoi-an-800px.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\hagiang.jpg",
+      "PackagePath": "staticwebassets\\images\\hagiang.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\nhatrang.jpg",
+      "PackagePath": "staticwebassets\\images\\nhatrang.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\nuichua1.jpg",
+      "PackagePath": "staticwebassets\\images\\nuichua1.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\nuichua2.webp",
+      "PackagePath": "staticwebassets\\images\\nuichua2.webp"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\nuichua3.jpg",
+      "PackagePath": "staticwebassets\\images\\nuichua3.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\nuichua4.jpg",
+      "PackagePath": "staticwebassets\\images\\nuichua4.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\phuquoc.jpg",
+      "PackagePath": "staticwebassets\\images\\phuquoc.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\resorthue.jpg",
+      "PackagePath": "staticwebassets\\images\\resorthue.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\songsg.jpg",
+      "PackagePath": "staticwebassets\\images\\songsg.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\taybac.jpg",
+      "PackagePath": "staticwebassets\\images\\taybac.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\images\\tourhanoihalong.jpg",
+      "PackagePath": "staticwebassets\\images\\tourhanoihalong.jpg"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.VietCenter.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.VietCenter.props",
+      "PackagePath": "build\\VietCenter.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.VietCenter.props",
+      "PackagePath": "buildMultiTargeting\\VietCenter.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.VietCenter.props",
+      "PackagePath": "buildTransitive\\VietCenter.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

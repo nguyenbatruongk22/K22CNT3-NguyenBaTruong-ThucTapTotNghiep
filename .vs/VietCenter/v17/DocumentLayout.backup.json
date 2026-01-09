@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VietCenter\\VietCenter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F73E865D-598D-43DC-85BE-9400CAF9AA44}|VietCenter\\VietCenter.csproj|d:\\vietcenter\\vietcenter\\vietcenter\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F73E865D-598D-43DC-85BE-9400CAF9AA44}|VietCenter\\VietCenter.csproj|solutionrelative:vietcenter\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73E865D-598D-43DC-85BE-9400CAF9AA44}|VietCenter\\VietCenter.csproj|d:\\vietcenter\\vietcenter\\vietcenter\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F73E865D-598D-43DC-85BE-9400CAF9AA44}|VietCenter\\VietCenter.csproj|solutionrelative:vietcenter\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73E865D-598D-43DC-85BE-9400CAF9AA44}|VietCenter\\VietCenter.csproj|d:\\vietcenter\\vietcenter\\vietcenter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73E865D-598D-43DC-85BE-9400CAF9AA44}|VietCenter\\VietCenter.csproj|solutionrelative:vietcenter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73E865D-598D-43DC-85BE-9400CAF9AA44}|VietCenter\\VietCenter.csproj|d:\\vietcenter\\vietcenter\\vietcenter\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F73E865D-598D-43DC-85BE-9400CAF9AA44}|VietCenter\\VietCenter.csproj|solutionrelative:vietcenter\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VietCenter\\VietCenter\\VietCenter\\Program.cs",
+              "RelativeDocumentMoniker": "VietCenter\\Program.cs",
+              "ToolTip": "D:\\VietCenter\\VietCenter\\VietCenter\\Program.cs",
+              "RelativeToolTip": "VietCenter\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:58:07.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\VietCenter\\VietCenter\\VietCenter\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietCenter\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\VietCenter\\VietCenter\\VietCenter\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "VietCenter\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T07:50:25.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "VietCenter\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\VietCenter\\VietCenter\\VietCenter\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "VietCenter\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAI8BAAAAAAAAAAAAALUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-16T07:49:46.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\VietCenter\\VietCenter\\VietCenter\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "VietCenter\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\VietCenter\\VietCenter\\VietCenter\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "VietCenter\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAIwDIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T07:48:48.926Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+﻿html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+/* ===== HEADER ===== */
+.top-header {
+    background: #0b4f6c;
+    height: 70px;
+}
+
+.header-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    height: 45px;
+}
+
+.main-menu a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+    .main-menu a:hover {
+        border-bottom: 2px solid #4caf50;
+    }
+
+/* ===== BANNER ===== */
+.banner {
+    background: linear-gradient( rgba(11,79,108,0.55), rgba(11,79,108,0.55) ), url('/images/banner.jpg') center/cover no-repeat;
+    height: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-search {
+    background: white;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+    .banner-search input {
+        width: 420px;
+        padding: 10px;
+        border: 1px solid #ccc;
+    }
+
+    .banner-search button {
+        padding: 10px 20px;
+        background: #4caf50;
+        color: white;
+        border: none;
+    }
+
+/* ===== BLOG FIX TUYỆT ĐỐI ===== */
+.blog-section * {
+    box-sizing: border-box !important;
+}
+
+.blog-wrap {
+    max-width: 1320px;
+    margin: auto;
+    display: grid !important;
+    grid-template-columns: 2fr 1fr !important;
+    gap: 16px !important;
+}
+
+/* TRÁI */
+.blog-left {
+    position: relative;
+    height: 280px !important;
+    overflow: hidden;
+}
+
+    .blog-left img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        display: block !important;
+    }
+
+/* PHẢI */
+.blog-right {
+    height: 280px !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    grid-template-rows: repeat(2, 1fr) !important;
+    gap: 16px !important;
+}
+
+    .blog-right div {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .blog-right img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        display: block !important;
+    }
+
+    /* NÚT */
+    .blog-left span,
+    .blog-right span {
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        background: rgba(0,0,0,.6);
+        color: #fff;
+        padding: 5px 12px;
+        font-size: 13px;
+    }
+
+
+
+/* ===== ĐIỂM ĐẾN ===== */
+.destination-section {
+    background: #f9f9f9;
+    padding: 40px 0;
+}
+
+.dest-grid {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 25px;
+}
+
+/* BÊN TRÁI */
+.dest-main {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+    .dest-main img {
+        width: 280px;
+        height: 180px;
+        object-fit: cover;
+    }
+
+.dest-content h4 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.dest-list .dest-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.dest-item img {
+    width: 90px;
+    height: 65px;
+    object-fit: cover;
+}
+
+.dest-item p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* SIDEBAR */
+.sidebar-box {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px #ddd;
+}
+
+    .sidebar-box h4 {
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    .sidebar-box ul {
+        padding-left: 15px;
+    }
+
+    .sidebar-box li {
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+
+.hotline {
+    background: #0b4f6c;
+    color: white;
+    text-align: center;
+}
+
+/* ===== ẨM THỰC + TOUR ===== */
+.food-tour-section {
+    background: #fff;
+    padding: 40px 0;
+}
+
+.food-tour-grid {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 25px;
+}
+
+/* ẨM THỰC */
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.food-item {
+    text-align: center;
+}
+
+    .food-item img {
+        width: 100%;
+        height: 140px;
+        object-fit: cover;
+    }
+
+    .food-item p {
+        margin-top: 6px;
+        font-size: 14px;
+    }
+
+/* TOUR ĐÃ XEM */
+.tour-seen {
+    background: #f9f9f9;
+    padding: 15px;
+}
+
+.tour-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+    .tour-item img {
+        width: 70px;
+        height: 55px;
+        object-fit: cover;
+    }
+
+    .tour-item p {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .tour-item span {
+        color: #e53935;
+        font-weight: bold;
+        font-size: 13px;
+    }
+/* ===== TOUR KHUYẾN MẠI ===== */
+.sale-tour-section {
+    background: #f9f9f9;
+    padding: 40px 0;
+}
+
+.sale-tour-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.sale-tour-card {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px #ddd;
+}
+
+    .sale-tour-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .sale-tour-card h4 {
+        margin: 10px 0;
+        font-size: 16px;
+    }
+
+    .sale-tour-card .price {
+        color: #e53935;
+        font-weight: bold;
+    }
+
+    .sale-tour-card button {
+        margin-top: 10px;
+        padding: 8px 20px;
+        background: #4caf50;
+        color: white;
+        border: none;
+    }
+/* ===== FOOTER ===== */
+footer {
+    background: #0b4f6c;
+    color: white;
+    padding-top: 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.footer-bottom {
+    background: #083d56;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+/* ===== BLOG LIST ===== */
+.blog-list-section {
+    padding: 40px 0;
+    background: #fff;
+}
+
+.blog-list-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.blog-card {
+    display: flex;
+    gap: 10px;
+    background: #f9f9f9;
+    padding: 10px;
+}
+
+    .blog-card img {
+        width: 120px;
+        height: 80px;
+        object-fit: cover;
+    }
+
+    .blog-card h4 {
+        font-size: 15px;
+        margin: 0;
+    }
+
+/* ===== CHUYẾN ĐI ẤN TƯỢNG ===== */
+.highlight-trip-section {
+    padding: 40px 0;
+    background: #fff;
+}
+
+.highlight-trip-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.highlight-item {
+    text-align: center;
+}
+
+    .highlight-item img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+
+    .highlight-item p {
+        margin-top: 6px;
+        font-size: 14px;
+    }
+
+/* ===== BANNER TRANG CHỦ ===== */
+.home-banner {
+    background-image:  url('../images/anhbanner.webp');
+    background-size: cover;
+    background-position: center;
+    height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* SEARCH BOX */
+.search-box {
+    background: white;
+    display: flex;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    z-index: 2;
+}
+
+    .search-box input {
+        width: 420px;
+        padding: 14px;
+        border: none;
+        outline: none;
+        font-size: 15px;
+    }
+
+    .search-box button {
+        background: #4caf50;
+        color: white;
+        border: none;
+        padding: 0 25px;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+.blog-section {
+    margin-top: 40px;
+}
+
+
+

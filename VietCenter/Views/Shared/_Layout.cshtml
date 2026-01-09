@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - VietCenter</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/VietCenter.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="top-header">
+        <div class="container header-flex">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="/images/logo.png" alt="VietCenter">
+            </div>
+
+            <!-- MENU -->
+            <nav class="main-menu">
+                <a href="/">Trang chủ</a>
+                <a href="#">Tour trong nước</a>
+                <a href="#">Tour nước ngoài</a>
+                <a href="#">Dịch vụ</a>
+                <a href="#">Blog</a>
+                <a href="#">Liên hệ</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+            <footer>
+                <div class="container footer-grid">
+
+                    <div>
+                        <h4>VietCenter Tourist</h4>
+                        <p>Đơn vị tổ chức tour du lịch trong và ngoài nước.</p>
+                    </div>
+
+                    <div>
+                        <h4>Liên hệ</h4>
+                        <p>Hotline: 0123 456 789</p>
+                        <p>Email: vietcenter@gmail.com</p>
+                    </div>
+
+                    <div>
+                        <h4>Dịch vụ</h4>
+                        <p>Tour trong nước</p>
+                        <p>Tour nước ngoài</p>
+                        <p>Khách sạn</p>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    © 2025 VietCenter. All rights reserved.
+                </div>
+            </footer>
+
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - VietCenter - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
